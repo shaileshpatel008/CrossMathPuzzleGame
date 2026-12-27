@@ -14,7 +14,7 @@ class AppConstants {
   static const String privacyPolicyUrl =
       'https://shaileshpatel008.github.io/CrossMathPuzzleGame/privacy-policy.html';
   static const String termsUrl = 'https://shaileshpatel008.github.io/CrossMathPuzzleGame/terms.html';
-  static const String supportEmail = 'support@example.com';
+  static const String supportEmail = 'shaileshrpatel008@gmail.com';
 
   // Game economy
   static const int startingHints = 3;

@@ -91,6 +91,6 @@ Welcome to CrossMath Puzzle!
 
 ## Privacy policy hosting (GitHub Pages)
 The policy and terms are in `docs/privacy-policy.html` and `docs/terms.html`.
-1. Replace `[DEVELOPER NAME]` and `[SUPPORT EMAIL]` in both files.
+1. Developer name (ShaileshPatel008) and support email are filled in both files.
 2. GitHub › repo **Settings › Pages** › *Build and deployment*: Source **Deploy from a branch**, Branch **main**, folder **/docs** › Save.
 3. After ~1 minute the policy is live at the URL above (the app's Settings already links to it).
